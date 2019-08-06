@@ -9,4 +9,4 @@ Welcome to the kaishi2019 wiki!
 
 ## 外部リンク
 - [vuccaken HP](http://rp2017xy.starfree.jp)
-- (学友会)[https://www.ritsumei.club]
+- [学友会](https://www.ritsumei.club)
