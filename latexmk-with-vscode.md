@@ -1,4 +1,3 @@
-# latexmk with vscode
 
 latexmkとかに関するメモ。vscodeで使うことを前提にしている。
 
