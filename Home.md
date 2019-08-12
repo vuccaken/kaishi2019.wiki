@@ -8,6 +8,3 @@ Welcome to the kaishi2019 wiki!
 - [GitHubとは](https://github.com/vuccaken/kaishi2019/wiki/GitHubとは)
 
 
-## 外部リンク
-- [vuccaken HP](http://rp2017xy.starfree.jp)
-- [学友会](https://www.ritsumei.club)
