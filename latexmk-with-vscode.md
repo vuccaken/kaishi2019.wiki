@@ -48,7 +48,7 @@ $ latexmk test.tex
 7. `settings.json`に以下のコードをコピペする。
    - 注意：既に何か設定が書いてある場合はカンマ`,`で区切る。
 
-```json
+```js
 "latex-workshop.latex.tools": [
   {
     "name": "latexmk",
