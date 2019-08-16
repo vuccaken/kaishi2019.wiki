@@ -167,7 +167,7 @@ $ latexmk test.tex
 
 ### `files.associations`
 
-- defaultでは`*.sty`のシンタックハイライトが`"tex"`になっていたので`"latex"`に変更しただけ。
+- defaultでは`*.sty`のシンタックスハイライトが`"tex"`になっていたので`"latex"`に変更しただけ。
 
 
 
