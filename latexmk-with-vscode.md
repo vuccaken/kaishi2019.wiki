@@ -66,7 +66,9 @@ $ latexmk test.tex
       "$dvipdf = q/ dvipdfmx %O -o %D %S /",
       "-norc",
       "-pdfdvi",
-      "%DOC%"
+      "%DOC%",
+      "-e",
+      "$ENV{'TEXINPUTS'}='.//:' . $ENV{'TEXINPUTS'}"
     ]
   }
 ],
@@ -145,6 +147,10 @@ $ latexmk test.tex
   | `-file-line-error`         | エラーメッセージのstyleが変わるらしい。（よくわからない） |
   | `-halt-on-error`           | 最初のエラーが出た時点で処理を止める。                    |
   | `-shell-escape`            | シェルコマンドが使えるようになる。                        |
+
+- 最後の行の `$ENV{'TEXINPUTS'}='.//:' . $ENV{'TEXINPUTS'}`
+  - サブディレクトリに置いたstyファイルも読み込めるようにした。
+  - https://geniusium.hatenablog.com/entry/2019/08/18/183455
 
 
 
