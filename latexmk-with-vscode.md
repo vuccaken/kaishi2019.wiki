@@ -68,7 +68,7 @@ $ latexmk test.tex
       "-pdfdvi",
       "%DOC%",
       "-e",
-      "$ENV{'TEXINPUTS'}='.//:' . $ENV{'TEXINPUTS'}"
+      "$ENV{'TEXINPUTS'} = './sty/:' . '../sty/:' . $ENV{'TEXINPUTS'}"
     ]
   }
 ],
@@ -148,10 +148,11 @@ $ latexmk test.tex
   | `-halt-on-error`           | 最初のエラーが出た時点で処理を止める。                    |
   | `-shell-escape`            | シェルコマンドが使えるようになる。                        |
 
-- 最後の行の `$ENV{'TEXINPUTS'}='.//:' . $ENV{'TEXINPUTS'}`
-  - サブディレクトリに置いたstyファイルも読み込めるようにした。
-  - https://geniusium.hatenablog.com/entry/2019/08/18/183455
-
+- 最後の行の `$ENV{'TEXINPUTS'} = './sty/:' . '../sty/:' . $ENV{'TEXINPUTS'}`
+  - フォルダに入れたstyファイルも読み込めるようにした。
+  - はじめの `'./sty/:'` は、`main.tex` から見てのstyディレクトリのパス。
+  - ふたつめの `'../sty/:'` は `tex/*.tex` から見てのstyディレクトリのパス。
+  - `''` と `''` の間に打ってある `.` は文字連結のコマンド（perl）。
 
 
 ### `latex-workshop.latex.autoClean.run`
@@ -194,5 +195,4 @@ $ latexmk test.tex
 - LaTeX Workshop
 
   - [wiki](https://github.com/James-Yu/LaTeX-Workshop/wiki)
-
 
